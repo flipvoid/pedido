@@ -1,0 +1,99 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe6f0, #ffccff);
+    text-align: center;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    background: url(hearts.jpg) no-repeat center center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    filter: blur(8px) brightness(0.8);
+    z-index: -1;
+}
+
+.container {
+    background: rgba(255, 192, 203, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+}
+
+.pedido2 {
+    font-family: "Comic Sans MS" , "Comic Sans", cursive;
+    font-size: 2em;
+    color: #ff4d6d;
+    text-align: center;
+    margin-top: 20px;
+    animation: pulsar 1.5s infinite;
+}
+
+@keyframes pulsar {
+    0% {transform: scale(1);    
+    }
+    50%{
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+button {
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:first-of-type { 
+  background-color: #ff4d6d;
+  color: white;
+}
+
+button:first-of-type:hover {
+  background-color: #ff8099;
+  transform: scale(1.1);
+}
+
+button:last-of-type { 
+  background-color: #333;
+  color: white;
+}
+
+button:last-of-type:hover {
+  background-color: #555;
+  transform: scale(1.1);
+}
+
+footer h6 {
+  margin-top: 30px;
+  color: #555;
+  font-style: italic;
+}
+
+.arcane {
+    width: 200px;
+    height: auto;
+}
+
+.gato {
+    width: 400px;
+    height: auto;
+}
